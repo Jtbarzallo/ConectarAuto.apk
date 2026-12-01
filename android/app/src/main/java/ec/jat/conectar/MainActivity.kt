@@ -57,7 +57,7 @@ class MainActivity : Activity() {
         Datos.cargar(this)
         window.statusBarColor = FONDO
         window.navigationBarColor = FONDO
-        setContentView(armarPantalla())
+        Firma.poner(this, armarPantalla(), FONDO, TEXTO)
         pedirPermisos()
     }
 

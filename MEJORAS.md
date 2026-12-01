@@ -23,3 +23,4 @@
   "app para una versión antigua": es normal, se instala igual.
   Respaldo (regla JAT): radio elegida, opciones e historial en Descargas/ConectarAutoJAT/respaldo_conectar_auto.json;
   al reinstalar se recupera solo (al dar el permiso de archivos).
+- [x] 2026-11-30: pedido de Jorge: firma de autor **JanOceans** (olas verdes, "Jan" en verde) con "JAT – Jorge Andrés Toledo · Cuenca, Ecuador · mes y año de desarrollo" al pie de la pantalla. Fija abajo en la pantalla principal (Nov 2026).
